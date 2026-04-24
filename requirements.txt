@@ -1,0 +1,10 @@
+# 通用依赖（不包含 torch / torchvision；与已有 PyTorch 版本无关）
+# 若环境中已装好 PyTorch（例如 2.8.0+cu128），只需：
+#   pip install -r requirements.txt
+# 若尚未安装 PyTorch，可参考 requirements-torch-linux-cu132.txt（或其它官方安装命令）先装 GPU 版，再执行上一行。
+numpy>=1.23
+scipy>=1.10
+tqdm>=4.66
+h5py>=3.10
+scikit-learn>=1.3
+matplotlib>=3.7

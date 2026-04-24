@@ -1,0 +1,28 @@
+本目录（Linux 路径）：/root/autodl-tmp/UAVs_paper
+
+关于 D:\UAVs paper
+------------------
+当前环境为 Linux 容器，不存在 Windows 的 D: 盘。若需在 Windows 上使用，请把整个 UAVs_paper 文件夹复制到本机，例如：
+  D:\UAVs paper\
+
+已成功下载的 PDF
+----------------
+- Ashush_2023_Sensors_Swarm_RF_Unsupervised.pdf — 无监督机群 RF，Sensors 2023，DOI: 10.3390/s23031589
+- Kondratenko_2024_CEUR_UAV_RF_fingerprinting.pdf — CEUR-WS 开放获取
+- MDPI_ApplSci_2026_UAV_RF_transmission_statistics.pdf — Appl. Sci. 2026，RF 统计特征分类
+- MDPI_Drones_2024_FDGAF_CNN_drone_RF.pdf — Drones 2024，FDGAF-CNN
+- SciRep_2025_MDE_ALA_BP_UAV_RF.pdf — Sci Rep 2025，DroneRFa 相关实验，DOI: 10.1038/s41598-025-25498-z
+- JEIT_2024_DroneRFa_Yu_etal.pdf — 电子与信息学报 DroneRFa 数据集（中文）
+
+未能从本机自动拉取的文献（需浏览器 / 机构权限）
+----------------------------------------------
+- Sazdić-Jotić 等，多机检测，Expert Systems with Applications，DOI: 10.1016/j.eswa.2021.115928
+  数据：VTI_DroneSET_FFT，https://data.mendeley.com/datasets/s6tgnnp5n2.3
+
+- Delleji & Slimeni，RF-YOLO，Telecommunication Systems，DOI: 10.1007/s11235-025-01264-4
+
+- 张书衡等 / 翟茹萍等，系统工程与电子技术 2023，集群识别与波形识别（期刊站 PDF 常需登录）
+
+- Wang 等，Signal Image Video Processing，DOI: 10.1007/s11760-025-04433-9（Springer）
+
+RFUAV 基准：仓库与引用见 https://github.com/kitoweeknd/RFUAV

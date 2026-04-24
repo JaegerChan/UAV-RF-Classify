@@ -1,0 +1,11 @@
+# PyTorch + CUDA 13.2（Linux x86_64 / aarch64）
+# 使用官方 nightly 的 cu132 轮子；pytorch.org「稳定版」安装器目前以 cu118 / cu126 / cu128 为主，要与 CUDA 13.2 toolkit 对齐请用本索引。
+# 需满足：glibc >= 2.28；NVIDIA 驱动需支持 CUDA 13.2（一般应满足该 toolkit 对应的最低驱动版本）。
+#
+# pip install -U pip setuptools wheel
+# pip install -r requirements-torch-linux-cu132.txt
+#
+# 使用 --index-url（非 extra）可避免从 PyPI 误装不含 +cu132 的 torch 轮子。
+--index-url https://download.pytorch.org/whl/nightly/cu132
+torch>=2.1
+torchvision>=0.16

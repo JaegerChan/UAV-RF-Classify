@@ -1,0 +1,11 @@
+# 不纳入版本库：DroneRFa、stft_cache、outputs 前缀
+/DroneRFa/
+DroneRFa_*/
+DroneRFa*.rar
+stft_cache*
+outputs*
+
+# Python / IDE
+__pycache__/
+*.py[cod]
+.idea/
